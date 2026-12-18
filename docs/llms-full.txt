@@ -2,7 +2,7 @@
 
 > LAN Wi-Fi Manager is a free app for Windows and Ubuntu, with a macOS preview, that keeps you online when your computer is connected by both Ethernet (LAN) and Wi-Fi at the same time. It tests the internet through each adapter and, when the LAN fails or gets poor, makes Wi-Fi the preferred route, then switches back when the LAN recovers. Its Split mode can also use both lines at once: apps that follow the system proxy setting send each new connection over the LAN or the Wi-Fi, so several connections together can use both, while a single download stays on one line.
 
-This file is the full content of https://lan.bilalnasr.com/ and its guides, as plain Markdown. Last updated 2026-12-04, for version 2.7.1 on Windows and 2.6.1 on Ubuntu and macOS.
+This file is the full content of https://lan.bilalnasr.com/ and its guides, as plain Markdown. Last updated 2026-12-18, for version 2.7.2 on Windows and 2.6.1 on Ubuntu and macOS.
 
 ## At a glance
 
@@ -14,7 +14,7 @@ This file is the full content of https://lan.bilalnasr.com/ and its guides, as p
 | Systems | Windows 10 and 11. Ubuntu 24.04. macOS 13.6 or later as a preview, not yet tested on a real Mac. |
 | Price | Free for personal and work use. No ads, no paid tier, no account. |
 | Licence | Freeware, closed source. Please don't redistribute modified copies. |
-| Latest version | 2.7.1 for Windows, released 2026-12-04. 2.6.1 for Ubuntu and macOS, released 2026-11-05. First public release: 1.5.0, 2026-09-25. |
+| Latest version | 2.7.2 for Windows, released 2026-12-18. 2.6.1 for Ubuntu and macOS, released 2026-11-05. First public release: 1.5.0, 2026-09-25. |
 | Files | Windows: portable .exe, 1.9 MB, not code-signed. Ubuntu: .deb package, 8.5 MB. macOS: universal .dmg, 13.9 MB, not signed or notarized. |
 | Privacy | No telemetry. It contacts only your ping targets, your adapters' DNS servers, and the GitHub API to check for updates, which you can turn off. |
 | Developer | bilal-nasr, https://github.com/bilal-nasr. Contact: me@bilalnasr.com. Bug reports: https://github.com/bilal-nasr/lan-wifi-manager/issues or email. Ratings and feedback: a GitHub star or email, see https://lan.bilalnasr.com/#feedback |
@@ -60,12 +60,12 @@ With the default settings, a failover usually happens within about a minute of t
 
 ## Download and install
 
-Version 2.7.1 for Windows, released 2026-12-04, and 2.6.1 for Ubuntu and macOS, released 2026-11-05. Free for personal and work use. Older versions and release notes: https://github.com/bilal-nasr/lan-wifi-manager/releases
+Version 2.7.2 for Windows, released 2026-12-18, and 2.6.1 for Ubuntu and macOS, released 2026-11-05. Free for personal and work use. Older versions and release notes: https://github.com/bilal-nasr/lan-wifi-manager/releases
 
 ### Windows 10 and 11
 
 Portable, nothing to install. File: `LanWifiManager.exe`, 1.9 MB.
-Download: https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.7.1/LanWifiManager.exe (always the newest: https://github.com/bilal-nasr/lan-wifi-manager/releases/latest/download/LanWifiManager.exe)
+Download: https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.7.2/LanWifiManager.exe (always the newest: https://github.com/bilal-nasr/lan-wifi-manager/releases/latest/download/LanWifiManager.exe)
 
 1. Run the file. It is a single portable program.
 2. Allow administrator rights. Windows only lets admin programs change which connection it prefers.
@@ -73,7 +73,18 @@ Download: https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.7.
 
 Why the warning: the exe is not code-signed, so Windows doesn't recognise the publisher. To check the file, compare its hash in PowerShell with `Get-FileHash .\LanWifiManager.exe`.
 
-SHA-256: `752338ce0c56bd60ea7f1a79c6556c467ae9cb5e83d4fd9480fa36f8b92cf0c0`
+SHA-256: `fc7b2b583c6e0bdb1b5da8a2f12d108150df27d6a181d0522beca88da35fc332`
+
+Or install it with winget:
+
+1. In Terminal or PowerShell, run:
+   ```
+   winget install BilalNasr.LanWifiManager
+   ```
+2. Open a new terminal and run `lanwifimanager` to start the app.
+3. To update it later, run `winget upgrade BilalNasr.LanWifiManager`. A winget copy doesn't update itself.
+
+winget is behind: it currently installs version 2.5.0, because each new version is reviewed separately before winget offers it. For 2.7.2, use the download above.
 
 ### Ubuntu 24.04
 
@@ -194,7 +205,7 @@ It is free, but not open source. You can use it at home or at work, with no ads 
 
 ## Guide: Switch from Ethernet to Wi-Fi automatically on Windows 11 and 10
 
-Source: https://lan.bilalnasr.com/guides/switch-ethernet-to-wifi-windows/ (last updated 2026-12-04)
+Source: https://lan.bilalnasr.com/guides/switch-ethernet-to-wifi-windows/ (last updated 2026-12-18)
 
 ### The short answer
 
@@ -280,7 +291,7 @@ A metric set by hand can't notice a failure or switch back. People handle that w
 
 ## Guide: Ubuntu: use Wi-Fi when Ethernet has no internet
 
-Source: https://lan.bilalnasr.com/guides/ubuntu-ethernet-wifi-failover/ (last updated 2026-12-04)
+Source: https://lan.bilalnasr.com/guides/ubuntu-ethernet-wifi-failover/ (last updated 2026-12-18)
 
 ### The short answer
 
@@ -381,7 +392,7 @@ LAN Wi-Fi Manager tests both devices and changes the Wi-Fi route metric for you,
 
 ## Guide: Using Ethernet and Wi-Fi at the same time
 
-Source: https://lan.bilalnasr.com/guides/ethernet-and-wifi-at-the-same-time/ (last updated 2026-12-04)
+Source: https://lan.bilalnasr.com/guides/ethernet-and-wifi-at-the-same-time/ (last updated 2026-12-18)
 
 ### Can you use Ethernet and Wi-Fi at the same time?
 
