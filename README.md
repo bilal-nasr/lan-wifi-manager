@@ -31,9 +31,22 @@ Get the file for your system from the [latest release](https://github.com/bilal-
 
 **The macOS build is a preview: it has not yet been tested on a real Mac.** Monitoring and the speed display work without the helper; only switching needs it.
 
-The Windows app updates itself (**Settings → Updates & about → Check for updates**). On Ubuntu and macOS the app tells you when a new version is out and opens the download.
+A downloaded Windows app updates itself (**Settings → Updates & about → Check for updates**). On Ubuntu and macOS the app tells you when a new version is out and opens the download.
 
 > **Note:** GitHub adds **Source code (zip / tar.gz)** links to every release automatically. Here they contain this README, the screenshots and the website, not the app's source code, which isn't published. Download the file for your system instead.
+
+### Windows: install with winget
+
+1. In Terminal or PowerShell, run:
+
+   ```powershell
+   winget install BilalNasr.LanWifiManager
+   ```
+
+2. Open a new terminal and run `lanwifimanager` to start the app.
+3. To update it later, run `winget upgrade BilalNasr.LanWifiManager`. A winget copy doesn't update itself.
+
+winget is behind: it currently installs version 2.5.0, because each new version is reviewed separately before winget offers it. For the newest version, use the download above.
 
 ## Features
 
