@@ -37,7 +37,7 @@ A downloaded Windows app updates itself (**Settings → Updates & about → Chec
 
 ### Windows: install with winget
 
-1. In Terminal or PowerShell, run:
+1. Open Terminal or PowerShell the normal way, not as administrator, and run:
 
    ```powershell
    winget install BilalNasr.LanWifiManager
@@ -46,7 +46,7 @@ A downloaded Windows app updates itself (**Settings → Updates & about → Chec
 2. Open a new terminal and run `lanwifimanager` to start the app.
 3. To update it later, run `winget upgrade BilalNasr.LanWifiManager`. A winget copy doesn't update itself.
 
-winget is behind: it currently installs version 2.5.0, because each new version is reviewed separately before winget offers it. For the newest version, use the download above.
+winget is behind: it currently installs version 2.7.2, because each new version is reviewed separately before winget offers it. For the newest version, use the download above.
 
 ## Features
 

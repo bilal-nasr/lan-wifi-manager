@@ -64,10 +64,10 @@
       "applicationSubCategory": "Network failover",
       "installUrl": "https://lan.bilalnasr.com/#download",
       "operatingSystem": "Windows 10, Windows 11, Ubuntu 24.04, macOS 13.6 or later",
-      "softwareVersion": "2.7.2",
+      "softwareVersion": "2.8.0",
       "datePublished": "2026-09-25",
-      "dateModified": "2026-12-18",
-      "releaseNotes": "https://github.com/bilal-nasr/lan-wifi-manager/releases/tag/v2.7.2",
+      "dateModified": "2026-12-19",
+      "releaseNotes": "https://github.com/bilal-nasr/lan-wifi-manager/releases/tag/v2.8.0",
       "license": "https://github.com/bilal-nasr/lan-wifi-manager#license",
       "isAccessibleForFree": true,
       "image": "https://lan.bilalnasr.com/og-image.png",
@@ -80,9 +80,9 @@
         "https://lan.bilalnasr.com/settings.png"
       ],
       "downloadUrl": [
-        "https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.7.2/LanWifiManager.exe",
-        "https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.6.1/LanWifiManager_2.6.1_amd64.deb",
-        "https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.6.1/LanWifiManager_2.6.1_universal.dmg"
+        "https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager.exe",
+        "https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager_2.8.0_amd64.deb",
+        "https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager_2.8.0_universal.dmg"
       ],
       "author": { "@id": "https://lan.bilalnasr.com/#developer" },
       "publisher": { "@id": "https://lan.bilalnasr.com/#developer" },
@@ -101,7 +101,7 @@
     { "@type": "Question", "name": "Why does my computer keep using Ethernet when it has no internet?",
       "acceptedAnswer": { "@type": "Answer", "text": "The system ranks connections by their link, not by whether the internet behind them works. While the cable is plugged in and the adapter has an address, Ethernet keeps the better priority, even if the router, the modem or the network behind the cable has stopped working. Windows may show \"No internet\" and still send traffic over Ethernet. LAN Wi-Fi Manager tests the internet through each adapter and moves the priority to Wi-Fi when the LAN stops answering. That helps when your Wi-Fi reaches the internet a different way, such as a phone hotspot, a second provider or a separate router. If both come from the same router and that router or the provider is down, there is nothing better to switch to." } },
     { "@type": "Question", "name": "How quickly does it switch to Wi-Fi?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Usually within about a minute of the LAN failing, with the default settings. It checks every 30 seconds and switches after 2 bad checks in a row. In Settings, Monitoring, you can check as often as every 5 seconds and switch after a single bad check. The switch itself is immediate, because the Wi-Fi is already connected." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "Usually within about half a minute of the LAN failing, with the default settings. It checks every 30 seconds, repeats a bad check after about 3 seconds, and switches after 2 bad checks in a row. On Windows a pulled cable is noticed within about a second. In Settings, Monitoring, you can check as often as every 5 seconds and switch after a single bad check. The switch itself is immediate, because the Wi-Fi is already connected." } },
     { "@type": "Question", "name": "Does it switch back to Ethernet when the LAN works again?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. In Auto mode it moves back once the LAN has passed 2 good checks in a row (you can change the number), so a flaky cable does not make it bounce back and forth. When you quit, it hands the priority back to the system: on Windows it turns automatic metrics back on (so a metric you had set by hand is not kept), and on Ubuntu and macOS it restores the original order. That happens only while the setting to give the priority back on quit is on, which it is by default." } },
     { "@type": "Question", "name": "Does it combine Ethernet and Wi-Fi for more speed?",
@@ -148,7 +148,7 @@
       </ul>
     </nav>
     <div class="band-right">
-      <span class="ver">v2.7.2</span>
+      <span class="ver">v2.8.0</span>
       <a class="band-cta" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>Download</a>
     </div>
   </div>
@@ -180,13 +180,13 @@
         </div>
 
         <div class="row warn down" aria-hidden="true">
-          <span class="t">09:42<span class="s">:00</span></span><span class="spine" style="--i:2"></span>
+          <span class="t">09:41<span class="s">:33</span></span><span class="spine" style="--i:2"></span>
           <p class="msg">LAN check failed (2/2): no internet (no ping replies)</p>
           <span class="m no">no reply</span><span class="m">20<em>ms</em></span>
         </div>
 
         <div class="row switch to-wifi on-wifi">
-          <span class="t" aria-hidden="true">09:42<span class="s">:00</span></span><span class="spine" style="--i:3"></span>
+          <span class="t" aria-hidden="true">09:41<span class="s">:33</span></span><span class="spine" style="--i:3"></span>
           <div class="msg">
             <strong>LAN is down - switched to Wi-Fi</strong>
             <p>The cable stays plugged in and both adapters stay connected. Only the route priority changed, so the switch is instant.</p>
@@ -198,20 +198,20 @@
           <span class="t"></span><span class="spine" style="--i:4"></span>
           <div class="msg">
             <div class="get" aria-label="Download the latest version" role="group">
-              <a class="btn primary" data-os="win" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.7.2/LanWifiManager.exe">
+              <a class="btn primary" data-os="win" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager.exe">
                 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
                 <span><b>Windows 10 and 11</b><small>Portable .exe, 1.9 MB</small></span>
               </a>
-              <a class="btn" data-os="linux" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.6.1/LanWifiManager_2.6.1_amd64.deb">
+              <a class="btn" data-os="linux" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager_2.8.0_amd64.deb">
                 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
                 <span><b>Ubuntu 24.04</b><small>.deb package, 8.5 MB</small></span>
               </a>
-              <a class="btn" data-os="mac" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.6.1/LanWifiManager_2.6.1_universal.dmg">
+              <a class="btn" data-os="mac" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager_2.8.0_universal.dmg">
                 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
                 <span><b>macOS 13.6+ (preview)</b><small>Universal .dmg, 13.9 MB</small></span>
               </a>
             </div>
-            <p class="get-meta">Version 2.7.2 for Windows, 2.6.1 for Ubuntu and macOS<span class="dot" aria-hidden="true">·</span>18 December 2026<span class="dot" aria-hidden="true">·</span>Free, no account<span class="dot" aria-hidden="true">·</span><a href="#download">Install notes and checksums</a><span class="dot" aria-hidden="true">·</span><a href="#feedback">Report a bug or rate it</a></p>
+            <p class="get-meta">Version 2.8.0 for Windows, Ubuntu and macOS<span class="dot" aria-hidden="true">·</span>19 December 2026<span class="dot" aria-hidden="true">·</span>Free, no account<span class="dot" aria-hidden="true">·</span><a href="#download">Install notes and checksums</a><span class="dot" aria-hidden="true">·</span><a href="#feedback">Report a bug or rate it</a></p>
           </div>
           <span class="m" aria-hidden="true"></span><span class="m" aria-hidden="true"></span>
         </div>
@@ -251,7 +251,7 @@
             <tr><th scope="row">Systems</th><td>Windows 10 and 11. Ubuntu 24.04. macOS 13.6 or later as a preview, not yet tested on a real Mac.</td></tr>
             <tr><th scope="row">Price</th><td>Free for personal and work use. No ads, no paid tier, no account.</td></tr>
             <tr><th scope="row">Licence</th><td>Freeware, closed source. Please don't redistribute modified copies.</td></tr>
-            <tr><th scope="row">Latest version</th><td>2.7.2 for Windows, released <time datetime="2026-12-18">18 December 2026</time> (<a href="https://github.com/bilal-nasr/lan-wifi-manager/releases/tag/v2.7.2">release notes</a>). 2.6.1 for Ubuntu and macOS, released <time datetime="2026-11-05">5 November 2026</time> (<a href="https://github.com/bilal-nasr/lan-wifi-manager/releases/tag/v2.6.1">release notes</a>). First public release: 1.5.0, <time datetime="2026-09-25">25 September 2026</time>.</td></tr>
+            <tr><th scope="row">Latest version</th><td>2.8.0 for Windows, Ubuntu and macOS, released <time datetime="2026-12-19">19 December 2026</time> (<a href="https://github.com/bilal-nasr/lan-wifi-manager/releases/tag/v2.8.0">release notes</a>). First public release: 1.5.0, <time datetime="2026-09-25">25 September 2026</time>.</td></tr>
             <tr><th scope="row">Files</th><td>Windows: portable .exe, 1.9 MB, not code-signed. Ubuntu: .deb package, 8.5 MB. macOS: universal .dmg, 13.9 MB, not signed or notarized.</td></tr>
             <tr><th scope="row">Privacy</th><td>No telemetry. It contacts only your ping targets, your adapters' DNS servers, and the GitHub API to check for updates, which you can turn off.</td></tr>
             <tr><th scope="row">Developer</th><td><a href="https://github.com/bilal-nasr">bilal-nasr</a> on GitHub. Contact: <a href="mailto:me@bilalnasr.com">me@bilalnasr.com</a>. Bug reports go to <a href="https://github.com/bilal-nasr/lan-wifi-manager/issues">GitHub issues</a> or by email; <a href="#feedback">rate the app or report a bug</a>.</td></tr>
@@ -274,7 +274,7 @@
           <div class="strip-scroll" tabindex="0" role="region" aria-label="Route map example, scrolls sideways on small screens">
           <svg viewBox="0 0 960 240" role="img" aria-labelledby="strip-t strip-d">
             <title id="strip-t">Route map of a failover</title>
-            <desc id="strip-d">Two horizontal lines, LAN in green on top and Wi-Fi in blue below, with a check every 30 seconds. Traffic runs on LAN until the LAN stops replying at 2:00. After the second failed check, at 2:30, a vertical interchange moves traffic down to Wi-Fi. The LAN answers again at 4:00, and after its second good check, at 4:30, traffic moves back up to LAN.</desc>
+            <desc id="strip-d">Two horizontal lines, LAN in green on top and Wi-Fi in blue below, with a check every 30 seconds. Traffic runs on LAN until the LAN stops replying at 2:00. The first failed check is repeated 3 seconds later, and after that second failed check, at 2:03, a vertical interchange moves traffic down to Wi-Fi. The LAN answers again at 4:00, and after its second good check, at 4:33, traffic moves back up to LAN.</desc>
             <g aria-hidden="true">
               <!-- line names -->
               <circle class="bl" cx="20" cy="80" r="14"/><text class="bi" x="20" y="85" text-anchor="middle">L</text>
@@ -282,52 +282,52 @@
               <circle class="bw" cx="20" cy="170" r="14"/><text class="bi" x="20" y="175" text-anchor="middle">W</text>
               <text class="name" x="42" y="176">Wi-Fi</text>
               <!-- standby tracks -->
-              <line class="wifi-stb" x1="110" y1="170" x2="457.5" y2="170" stroke-width="3.5"/>
-              <line class="wifi-stb" x1="727.5" y1="170" x2="940" y2="170" stroke-width="3.5"/>
-              <line class="lan-stb" x1="626" y1="80" x2="727.5" y2="80" stroke-width="3.5"/>
+              <line class="wifi-stb" x1="110" y1="170" x2="396.75" y2="170" stroke-width="3.5"/>
+              <line class="wifi-stb" x1="734.25" y1="170" x2="940" y2="170" stroke-width="3.5"/>
+              <line class="lan-stb" x1="626" y1="80" x2="734.25" y2="80" stroke-width="3.5"/>
               <!-- the LAN with no replies -->
               <line class="down-trk" x1="342" y1="80" x2="626" y2="80" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 9"/>
               <!-- running lines -->
               <line class="lan-run" x1="110" y1="80" x2="342" y2="80" stroke-width="8"/>
-              <line class="wifi-run" x1="457.5" y1="170" x2="727.5" y2="170" stroke-width="8"/>
-              <line class="lan-run" x1="727.5" y1="80" x2="940" y2="80" stroke-width="8"/>
+              <line class="wifi-run" x1="396.75" y1="170" x2="734.25" y2="170" stroke-width="8"/>
+              <line class="lan-run" x1="734.25" y1="80" x2="940" y2="80" stroke-width="8"/>
               <!-- termini -->
               <line class="lan-run" x1="110" y1="68" x2="110" y2="92" stroke-width="4"/>
               <line class="wifi-stb" x1="110" y1="160" x2="110" y2="180" stroke-width="3.5"/>
               <!-- stations: LAN ticks above, Wi-Fi ticks below -->
               <g class="tick-lan" stroke-width="3">
                 <line x1="120" y1="62" x2="120" y2="76"/><line x1="187.5" y1="62" x2="187.5" y2="76"/><line x1="255" y1="62" x2="255" y2="76"/><line x1="322.5" y1="62" x2="322.5" y2="76"/>
-                <line x1="795" y1="62" x2="795" y2="76"/><line x1="862.5" y1="62" x2="862.5" y2="76"/>
+                <line x1="801.75" y1="62" x2="801.75" y2="76"/><line x1="869.25" y1="62" x2="869.25" y2="76"/>
               </g>
-              <g class="tick-lan" stroke-width="3" opacity=".42"><line x1="660" y1="66" x2="660" y2="78"/></g>
+              <g class="tick-lan" stroke-width="3" opacity=".42"><line x1="666.75" y1="66" x2="666.75" y2="78"/></g>
               <g class="tick-wifi" stroke-width="3" opacity=".42">
-                <line x1="120" y1="172" x2="120" y2="184"/><line x1="187.5" y1="172" x2="187.5" y2="184"/><line x1="255" y1="172" x2="255" y2="184"/><line x1="322.5" y1="172" x2="322.5" y2="184"/><line x1="390" y1="172" x2="390" y2="184"/>
-                <line x1="795" y1="172" x2="795" y2="184"/><line x1="862.5" y1="172" x2="862.5" y2="184"/><line x1="930" y1="172" x2="930" y2="184"/>
+                <line x1="120" y1="172" x2="120" y2="184"/><line x1="187.5" y1="172" x2="187.5" y2="184"/><line x1="255" y1="172" x2="255" y2="184"/><line x1="322.5" y1="172" x2="322.5" y2="184"/>
+                <line x1="801.75" y1="172" x2="801.75" y2="184"/><line x1="869.25" y1="172" x2="869.25" y2="184"/><line x1="936.75" y1="172" x2="936.75" y2="184"/>
               </g>
               <g class="tick-wifi" stroke-width="3">
-                <line x1="525" y1="174" x2="525" y2="188"/><line x1="592.5" y1="174" x2="592.5" y2="188"/><line x1="660" y1="174" x2="660" y2="188"/>
+                <line x1="464.25" y1="174" x2="464.25" y2="188"/><line x1="531.75" y1="174" x2="531.75" y2="188"/><line x1="599.25" y1="174" x2="599.25" y2="188"/><line x1="666.75" y1="174" x2="666.75" y2="188"/>
               </g>
               <!-- no replies -->
               <g class="ring-down" stroke-width="2.5">
-                <circle cx="390" cy="80" r="5.5"/><circle cx="525" cy="80" r="5.5"/><circle cx="592.5" cy="80" r="5.5"/>
+                <circle cx="464.25" cy="80" r="5.5"/><circle cx="531.75" cy="80" r="5.5"/><circle cx="599.25" cy="80" r="5.5"/>
               </g>
               <!-- interchanges -->
-              <rect class="cap" x="450.5" y="80" width="14" height="90" rx="7" stroke-width="3.5"/>
-              <path d="M457.5 102V148M453.5 143l4 5 4-5" fill="none" stroke="currentColor" class="arrow" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"/>
-              <circle class="ring-x" cx="457.5" cy="80" r="8.5" stroke-width="3.5"/>
-              <circle class="ring-x" cx="457.5" cy="170" r="8.5" stroke-width="3.5"/>
-              <rect class="cap" x="720.5" y="80" width="14" height="90" rx="7" stroke-width="3.5"/>
-              <path d="M727.5 148V102M723.5 107l4-5 4 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"/>
-              <circle class="ring-x" cx="727.5" cy="80" r="8.5" stroke-width="3.5"/>
-              <circle class="ring-x" cx="727.5" cy="170" r="8.5" stroke-width="3.5"/>
+              <rect class="cap" x="389.75" y="80" width="14" height="90" rx="7" stroke-width="3.5"/>
+              <path d="M396.75 102V148M392.75 143l4 5 4-5" fill="none" stroke="currentColor" class="arrow" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"/>
+              <circle class="ring-x" cx="396.75" cy="80" r="8.5" stroke-width="3.5"/>
+              <circle class="ring-x" cx="396.75" cy="170" r="8.5" stroke-width="3.5"/>
+              <rect class="cap" x="727.25" y="80" width="14" height="90" rx="7" stroke-width="3.5"/>
+              <path d="M734.25 148V102M730.25 107l4-5 4 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"/>
+              <circle class="ring-x" cx="734.25" cy="80" r="8.5" stroke-width="3.5"/>
+              <circle class="ring-x" cx="734.25" cy="170" r="8.5" stroke-width="3.5"/>
               <!-- the train, heading for the next check -->
               <circle class="train-o" cx="912" cy="80" r="9.5" stroke-width="3"/>
               <circle class="train-i" cx="912" cy="80" r="4.5"/>
               <!-- labels -->
-              <text class="lbl" x="457.5" y="28" text-anchor="middle">2:30 to Wi-Fi</text>
-              <text class="lbl2" x="457.5" y="45" text-anchor="middle">2nd bad check</text>
-              <text class="lbl" x="727.5" y="28" text-anchor="middle">4:30 to LAN</text>
-              <text class="lbl2" x="727.5" y="45" text-anchor="middle">2nd good check</text>
+              <text class="lbl" x="396.75" y="28" text-anchor="middle">2:03 to Wi-Fi</text>
+              <text class="lbl2" x="396.75" y="45" text-anchor="middle">2nd bad check, 3 s after the 1st</text>
+              <text class="lbl" x="734.25" y="28" text-anchor="middle">4:33 to LAN</text>
+              <text class="lbl2" x="734.25" y="45" text-anchor="middle">2nd good check</text>
               <!-- time axis -->
               <g class="axis" text-anchor="middle">
                 <text x="120" y="222">0:00</text><text x="255" y="222">1:00</text><text x="390" y="222">2:00</text><text x="525" y="222">3:00</text><text x="660" y="222">4:00</text><text x="795" y="222">5:00</text><text x="930" y="222">6:00</text>
@@ -432,14 +432,14 @@
     <div class="wrap board">
       <header>
         <h2 id="h-download">Download and install</h2>
-        <p>Version 2.7.2 for Windows, released 18 December 2026, and 2.6.1 for Ubuntu and macOS, released 5 November 2026. Free for personal and work use. Older versions and release notes are on the <a href="https://github.com/bilal-nasr/lan-wifi-manager/releases">releases page</a>.</p>
+        <p>Version 2.8.0 for Windows, Ubuntu and macOS, released 19 December 2026. Free for personal and work use. Older versions and release notes are on the <a href="https://github.com/bilal-nasr/lan-wifi-manager/releases">releases page</a>.</p>
       </header>
       <div class="board-body">
         <div class="os" id="windows">
           <h3>Windows 10 and 11<small>Portable, nothing to install</small></h3>
           <div class="os-body">
             <div class="file">
-              <a class="btn primary" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.7.2/LanWifiManager.exe"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>LanWifiManager.exe</a>
+              <a class="btn primary" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager.exe"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>LanWifiManager.exe</a>
               <span class="size">1.9 MB</span>
             </div>
             <ol>
@@ -448,17 +448,17 @@
               <li>If SmartScreen says <b>Windows protected your PC</b>, choose <b>More info</b>, then <b>Run anyway</b>.</li>
             </ol>
             <p class="note"><b>Why the warning:</b> the exe is not code-signed, so Windows doesn't recognise the publisher. If you want to check the file, compare its hash: in PowerShell, <code class="nw">Get-FileHash .\LanWifiManager.exe</code>.</p>
-            <p class="hash">SHA-256 <code>fc7b2b583c6e0bdb1b5da8a2f12d108150df27d6a181d0522beca88da35fc332</code></p>
+            <p class="hash">SHA-256 <code>8b1d85bf5b2aae87d578e89f43686637e27e4bca9ebbe9377327ff629b729b36</code></p>
             <p id="winget"><b>Or install it with winget</b></p>
             <ol>
-              <li>In Terminal or PowerShell, run:</li>
+              <li>Open Terminal or PowerShell the normal way, not as administrator, and run:</li>
             </ol>
             <div class="code"><pre><code>winget install BilalNasr.LanWifiManager</code></pre></div>
             <ol start="2">
               <li>Open a new terminal and run <code>lanwifimanager</code> to start the app.</li>
               <li>To update it later, run <code>winget upgrade BilalNasr.LanWifiManager</code>. A winget copy doesn't update itself.</li>
             </ol>
-            <p class="note"><b>winget is behind:</b> it currently installs version 2.5.0, because each new version is reviewed separately before winget offers it. For 2.7.2, use the download above.</p>
+            <p class="note"><b>winget is behind:</b> it currently installs version 2.7.2, because each new version is reviewed separately before winget offers it. For 2.8.0, use the download above.</p>
           </div>
         </div>
 
@@ -466,17 +466,17 @@
           <h3>Ubuntu 24.04<small>64-bit .deb package</small></h3>
           <div class="os-body">
             <div class="file">
-              <a class="btn" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.6.1/LanWifiManager_2.6.1_amd64.deb"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>LanWifiManager_2.6.1_amd64.deb</a>
+              <a class="btn" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager_2.8.0_amd64.deb"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>LanWifiManager_2.8.0_amd64.deb</a>
               <span class="size">8.5 MB</span>
             </div>
             <ol>
               <li>In the folder you downloaded it to, install it:</li>
             </ol>
-            <div class="code"><pre><code>sudo apt install ./LanWifiManager_2.6.1_amd64.deb</code></pre></div>
+            <div class="code"><pre><code>sudo apt install ./LanWifiManager_2.8.0_amd64.deb</code></pre></div>
             <ol start="2">
               <li>Open <b>LAN Wi-Fi Manager</b> from the app list. Switching needs no password: NetworkManager allows it for the signed-in user.</li>
             </ol>
-            <p class="hash">SHA-256 <code>d8ef9d471a25e53cadfda7127ab95e3d3416562b39804212daa9448b09bb1007</code></p>
+            <p class="hash">SHA-256 <code>969a323c063231f5df21d1cc4be513fbbb86b4c3f625d418b2c718720ae4c214</code></p>
           </div>
         </div>
 
@@ -484,7 +484,7 @@
           <h3>macOS 13.6 or later<small>Universal .dmg, Apple silicon and Intel</small><span class="tag">Preview: not yet tested on a real Mac</span></h3>
           <div class="os-body">
             <div class="file">
-              <a class="btn" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.6.1/LanWifiManager_2.6.1_universal.dmg"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>LanWifiManager_2.6.1_universal.dmg</a>
+              <a class="btn" href="https://github.com/bilal-nasr/lan-wifi-manager/releases/download/v2.8.0/LanWifiManager_2.8.0_universal.dmg"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>LanWifiManager_2.8.0_universal.dmg</a>
               <span class="size">13.9 MB</span>
             </div>
             <ol>
@@ -493,7 +493,7 @@
               <li>Allow the one-time switching helper when the app asks. This needs an administrator account.</li>
             </ol>
             <p class="note"><b>Why the warning:</b> the app is not signed or notarized by Apple. Monitoring and the speed display work without the helper; only switching needs it. Please report anything that doesn't work in an <a href="https://github.com/bilal-nasr/lan-wifi-manager/issues">issue</a>.</p>
-            <p class="hash">SHA-256 <code>afeb6887aa5616f26656e1f85a533659bdee852b8d7210e2e0059de83bd18604</code></p>
+            <p class="hash">SHA-256 <code>54bee38bb4eb8b0bdbbc1fb1369d234180ef7fe267d19f23ed75e5b59e3a5565</code></p>
           </div>
         </div>
 
@@ -518,7 +518,7 @@
             <tr><th scope="row">macOS service order</th><td data-h="What it does well">Uses the first service in your list and falls back to the next one when the link drops.</td><td data-h="Where it falls short">When Ethernet keeps its address but the internet behind it is gone, people report the fallback is slow or doesn't happen.</td></tr>
             <tr><th scope="row">Dual-WAN router</th><td data-h="What it does well">Fails over for every device on the network, without software on each computer.</td><td data-h="Where it falls short">Costs a router and setup time, and both internet connections have to reach that router (wired, USB modem or Wi-Fi uplink, depending on the model).</td></tr>
             <tr><th scope="row">Speedify</th><td data-h="What it does well">A bonding VPN service (a free tier with a data cap, paid plans for regular use) that fails over smoothly on many platforms.</td><td data-h="Where it falls short">Your traffic goes through Speedify's servers, and regular use needs a paid plan.</td></tr>
-            <tr class="self"><th scope="row">LAN Wi-Fi Manager</th><td data-h="What it does well">Tests both links through their own adapters, switches by route priority with both kept connected, and switches back. Split can also spread new connections over both lines, through a local proxy on your own computer. Free, no account, no outside servers in the path.</td><td data-h="Where it falls short">Only helps when the Wi-Fi has its own route to the internet (hotspot, second provider or separate router). One computer at a time. With default settings a switch takes up to about a minute. No bonding: in Split a single download, call or game stays on one line, and apps that ignore the proxy setting aren't covered. Closed source and unsigned, and the macOS build is untested.</td></tr>
+            <tr class="self"><th scope="row">LAN Wi-Fi Manager</th><td data-h="What it does well">Tests both links through their own adapters, switches by route priority with both kept connected, and switches back. Split can also spread new connections over both lines, through a local proxy on your own computer. Free, no account, no outside servers in the path.</td><td data-h="Where it falls short">Only helps when the Wi-Fi has its own route to the internet (hotspot, second provider or separate router). One computer at a time. With default settings a switch can take a little over half a minute. No bonding: in Split a single download, call or game stays on one line, and apps that ignore the proxy setting aren't covered. Closed source and unsigned, and the macOS build is untested.</td></tr>
           </tbody>
         </table>
       </div>
@@ -564,7 +564,7 @@
         </details>
         <details>
           <summary>How quickly does it switch to Wi-Fi?</summary>
-          <div class="a"><p>Usually within about a minute of the LAN failing, with the default settings. It checks every 30 seconds and switches after 2 bad checks in a row. In Settings, Monitoring, you can check as often as every 5 seconds and switch after a single bad check. The switch itself is immediate, because the Wi-Fi is already connected.</p></div>
+          <div class="a"><p>Usually within about half a minute of the LAN failing, with the default settings. It checks every 30 seconds, repeats a bad check after about 3 seconds, and switches after 2 bad checks in a row. On Windows a pulled cable is noticed within about a second. In Settings, Monitoring, you can check as often as every 5 seconds and switch after a single bad check. The switch itself is immediate, because the Wi-Fi is already connected.</p></div>
         </details>
         <details>
           <summary>Does it switch back to Ethernet when the LAN works again?</summary>
@@ -613,7 +613,7 @@
         <p>One person makes this app, and every report is read. If something broke, or it saved your evening, say so. Since 2.6.0 the app can do both for you: Report a bug and Rate this app are built in, and nothing is sent until you send it.</p>
       </header>
       <ul class="board-body links">
-        <li><a href="https://github.com/bilal-nasr/lan-wifi-manager/issues/new"><b>Report a bug on GitHub</b><span>Public and searchable. Include your system, the app version (v2.7.2 is the latest on Windows, v2.6.1 on Ubuntu and macOS) and the Log tab lines around the problem.</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+        <li><a href="https://github.com/bilal-nasr/lan-wifi-manager/issues/new"><b>Report a bug on GitHub</b><span>Public and searchable. Include your system, the app version (v2.8.0 is the latest) and the Log tab lines around the problem.</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></li>
         <li><a href="mailto:me@bilalnasr.com?subject=LAN%20Wi-Fi%20Manager%20bug%20report"><b>Report a bug by email</b><span>Prefer not to use GitHub? Write to me@bilalnasr.com with the same details.</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></li>
         <li><a href="https://github.com/bilal-nasr/lan-wifi-manager"><b>Rate it with a star on GitHub</b><span>Press Star at the top of the repository. It is the quickest way to tell me, and others, that it works.</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></li>
         <li><a href="mailto:me@bilalnasr.com?subject=LAN%20Wi-Fi%20Manager%20feedback"><b>Rate it or send feedback by email</b><span>Tell me what worked, what didn't, and which system you use. The macOS build is a preview, so reports from real Macs help most.</span><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></li>
